@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <section>
+        <div class="topnav">
+            <a class="active" href="add.html">Home</a>
+            <a href="#aboutme">About me</a>
+            <a href="#Gallery">#Gallery</a>
+            <a href="#contact us">Contact_us</a>
+        </div><br>
+        <span class="border trans" style="font-size: 40px;">
+            <center>Welcome to our website</center>
+        </span><br>
+    </section>
+    <section>
+        <img class="myslides" src="breakfast-1804436_960_720.jpg" style="height: 500px;">
+        <img class="myslides" src="hamburger-8026582_960_720.jpg" style="height: 500px;">
+        <img class="myslides" src="blueberries-9450130_960_720.webp" style="height: 500px;">
+    </section>
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("myslides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) { myIndex = 1 }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 3000)
+        }
+
+    </script>
+    <h2>
+        <center>American cuisine</center>
+    </h2>
+    <p>American cuisine consists of the cooking style and traditional dishes prepared in the United States, an
+        especially
+        diverse culture in a large country with a long history of immigration. It principally derives from a mixing of
+        European
+        cuisine, Native American and Alaskan cuisine, and African American cuisine, known as soul food.[1] The
+        Northeast,
+        Midwest, Mid-Atlantic, South, West, Southwest, and insular areas all have distinctive elements, reflecting local
+        food
+        resources, local demographics, and local innovation. These developments have also given some states and cities
+        distinctive elements.</p>
+    <br>
+    <div class="pimg1">
+        <div class="ptext">
+            <span class="border trans">
+                Image one text
+                <p>Bread</p>
+                <p>
+                    <img src="breakfast-1804436_960_720.jpg"
+                        style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+                  
+                </p>
+            </span>
+        </div>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+    <div class="pimg2">
+        <div class="ptext">
+            <span class="border trans">
+                Image two text
+                <p>Hamburger</p>
+                <p>
+                    <img src="hamburger-8026582_960_720.jpg"
+                        style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+
+                    
+                  
+                </p>
+            </span>
+        </div>
+    </div>
+    <br><br><br>
+    <div class="pimg3">
+        <div class="ptext">
+            <span class="border trans">
+                Image three text
+            <p>Blueberries</p>
+            <p>
+                <img src="blueberries-9450130_960_720.webp" style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+            
+            </p>
+            </span>
+        </div>
+    </div>
+<section class="section section-dark">
+    all @copy rights reserved by kamalgo barry
+</section>
+</body>
+
+</html>
